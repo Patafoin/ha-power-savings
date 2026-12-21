@@ -1,6 +1,7 @@
 {
   "domain": "power_savings",
   "name": "Power Savings",
+  "categories": ["energy.solar_batteries"],
   "codeowners": ["@Patafoin"],
   "config_flow": true,
   "dependencies": ["energy", "recorder"],
