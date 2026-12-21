@@ -1,0 +1,155 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "First tariff",
+        "description": "What a kWh from the grid costs over a period. Start with the oldest one you want to count: your past production is valued too. You can add the next ones afterwards.",
+        "data": {
+          "start_date": "Start date",
+          "end_date": "End date",
+          "pricing": "Kind of tariff"
+        },
+        "data_description": {
+          "start_date": "First day this price applies.",
+          "end_date": "Last day this price applies. Leave empty while it is in force: it stops by itself when the next tariff starts."
+        }
+      },
+      "single": {
+        "title": "Single price",
+        "data": {
+          "price": "Price of a kWh"
+        },
+        "data_description": {
+          "price": "All taxes included, as on your bill, without the subscription."
+        }
+      },
+      "peak_off_peak": {
+        "title": "Peak and off-peak hours",
+        "description": "Hours outside the off-peak slots are peak hours. A slot may cross midnight, such as 22:30 to 06:30.",
+        "data": {
+          "peak_price": "Peak price of a kWh",
+          "off_peak_price": "Off-peak price of a kWh",
+          "off_peak_start_1": "Off-peak slot 1: start",
+          "off_peak_end_1": "Off-peak slot 1: end",
+          "off_peak_start_2": "Off-peak slot 2: start",
+          "off_peak_end_2": "Off-peak slot 2: end",
+          "off_peak_start_3": "Off-peak slot 3: start",
+          "off_peak_end_3": "Off-peak slot 3: end"
+        },
+        "data_description": {
+          "peak_price": "All taxes included, as on your bill, without the subscription.",
+          "off_peak_price": "All taxes included, as on your bill, without the subscription."
+        }
+      }
+    },
+    "error": {
+      "end_before_start": "The end date is before the start date.",
+      "same_start": "Another tariff already starts on this date.",
+      "overlap": "These dates overlap another tariff.",
+      "incomplete_slot": "Give both the start and the end of the slot.",
+      "empty_slot": "The slot starts and ends at the same time."
+    },
+    "abort": {
+      "no_solar": "The Energy dashboard has no solar production. Add your panels in Settings > Dashboards > Energy, then try again.",
+      "single_instance_allowed": "Already set up. Add a tariff from the integration page."
+    }
+  },
+  "config_subentries": {
+    "tariff": {
+      "entry_type": "Tariff",
+      "initiate_flow": {
+        "user": "Add a tariff",
+        "reconfigure": "Change the tariff"
+      },
+      "step": {
+        "user": {
+          "title": "Add a tariff",
+          "description": "What a kWh from the grid costs over a period.",
+          "data": {
+            "start_date": "Start date",
+            "end_date": "End date",
+            "pricing": "Kind of tariff"
+          },
+          "data_description": {
+            "start_date": "First day this price applies.",
+            "end_date": "Last day this price applies. Leave empty while it is in force: it stops by itself when the next tariff starts."
+          }
+        },
+        "reconfigure": {
+          "title": "Change the tariff",
+          "description": "What a kWh from the grid costs over a period.",
+          "data": {
+            "start_date": "Start date",
+            "end_date": "End date",
+            "pricing": "Kind of tariff"
+          },
+          "data_description": {
+            "start_date": "First day this price applies.",
+            "end_date": "Last day this price applies. Leave empty while it is in force: it stops by itself when the next tariff starts."
+          }
+        },
+        "single": {
+          "title": "Single price",
+          "data": {
+            "price": "Price of a kWh"
+          },
+          "data_description": {
+            "price": "All taxes included, as on your bill, without the subscription."
+          }
+        },
+        "peak_off_peak": {
+          "title": "Peak and off-peak hours",
+          "description": "Hours outside the off-peak slots are peak hours. A slot may cross midnight, such as 22:30 to 06:30.",
+          "data": {
+            "peak_price": "Peak price of a kWh",
+            "off_peak_price": "Off-peak price of a kWh",
+            "off_peak_start_1": "Off-peak slot 1: start",
+            "off_peak_end_1": "Off-peak slot 1: end",
+            "off_peak_start_2": "Off-peak slot 2: start",
+            "off_peak_end_2": "Off-peak slot 2: end",
+            "off_peak_start_3": "Off-peak slot 3: start",
+            "off_peak_end_3": "Off-peak slot 3: end"
+          },
+          "data_description": {
+            "peak_price": "All taxes included, as on your bill, without the subscription.",
+            "off_peak_price": "All taxes included, as on your bill, without the subscription."
+          }
+        }
+      },
+      "error": {
+        "end_before_start": "The end date is before the start date.",
+        "same_start": "Another tariff already starts on this date.",
+        "overlap": "These dates overlap another tariff.",
+        "incomplete_slot": "Give both the start and the end of the slot.",
+        "empty_slot": "The slot starts and ends at the same time."
+      },
+      "abort": {
+        "reconfigure_successful": "The tariff has been changed."
+      }
+    }
+  },
+  "selector": {
+    "pricing": {
+      "options": {
+        "single": "Same price all day",
+        "peak_off_peak": "Peak and off-peak hours"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "self_consumption_savings": {
+        "name": "Self-consumption savings"
+      },
+      "production_value": {
+        "name": "Solar production value"
+      },
+      "self_consumed_energy": {
+        "name": "Self-consumed solar energy"
+      },
+      "produced_energy": {
+        "name": "Solar energy produced"
+      }
+    }
+  }
+}

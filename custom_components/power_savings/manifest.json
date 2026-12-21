@@ -1,0 +1,14 @@
+{
+  "domain": "power_savings",
+  "name": "Power Savings",
+  "codeowners": ["@Patafoin"],
+  "config_flow": true,
+  "dependencies": ["energy", "recorder"],
+  "documentation": "https://github.com/Patafoin/ha-power-savings",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/Patafoin/ha-power-savings/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "1.0.0"
+}

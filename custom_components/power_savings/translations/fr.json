@@ -1,0 +1,155 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Premier tarif",
+        "description": "Ce que coûte un kWh du réseau sur une période. Commencez par le plus ancien à prendre en compte : la production passée est valorisée aussi. Les suivants s'ajoutent ensuite.",
+        "data": {
+          "start_date": "Date de début",
+          "end_date": "Date de fin",
+          "pricing": "Type de tarif"
+        },
+        "data_description": {
+          "start_date": "Premier jour d'application de ce prix.",
+          "end_date": "Dernier jour d'application de ce prix. À laisser vide s'il est en vigueur : il s'arrête tout seul quand le tarif suivant commence."
+        }
+      },
+      "single": {
+        "title": "Tarif unique",
+        "data": {
+          "price": "Prix du kWh"
+        },
+        "data_description": {
+          "price": "Toutes taxes comprises, comme sur la facture, hors abonnement."
+        }
+      },
+      "peak_off_peak": {
+        "title": "Heures pleines / heures creuses",
+        "description": "Tout ce qui est hors des plages d'heures creuses est en heures pleines. Une plage peut passer minuit, par exemple de 22:30 à 06:30.",
+        "data": {
+          "peak_price": "Prix du kWh en heures pleines",
+          "off_peak_price": "Prix du kWh en heures creuses",
+          "off_peak_start_1": "Heures creuses, plage 1 : début",
+          "off_peak_end_1": "Heures creuses, plage 1 : fin",
+          "off_peak_start_2": "Heures creuses, plage 2 : début",
+          "off_peak_end_2": "Heures creuses, plage 2 : fin",
+          "off_peak_start_3": "Heures creuses, plage 3 : début",
+          "off_peak_end_3": "Heures creuses, plage 3 : fin"
+        },
+        "data_description": {
+          "peak_price": "Toutes taxes comprises, comme sur la facture, hors abonnement.",
+          "off_peak_price": "Toutes taxes comprises, comme sur la facture, hors abonnement."
+        }
+      }
+    },
+    "error": {
+      "end_before_start": "La date de fin est avant la date de début.",
+      "same_start": "Un autre tarif commence déjà à cette date.",
+      "overlap": "Ces dates chevauchent un autre tarif.",
+      "incomplete_slot": "Indiquez le début et la fin de la plage.",
+      "empty_slot": "La plage commence et finit à la même heure."
+    },
+    "abort": {
+      "no_solar": "Le tableau de bord Énergie n'a pas de production solaire. Ajoutez vos panneaux dans Paramètres > Tableaux de bord > Énergie, puis recommencez.",
+      "single_instance_allowed": "Déjà configurée. Ajoutez un tarif depuis la page de l'intégration."
+    }
+  },
+  "config_subentries": {
+    "tariff": {
+      "entry_type": "Tarif",
+      "initiate_flow": {
+        "user": "Ajouter un tarif",
+        "reconfigure": "Modifier le tarif"
+      },
+      "step": {
+        "user": {
+          "title": "Ajouter un tarif",
+          "description": "Ce que coûte un kWh du réseau sur une période.",
+          "data": {
+            "start_date": "Date de début",
+            "end_date": "Date de fin",
+            "pricing": "Type de tarif"
+          },
+          "data_description": {
+            "start_date": "Premier jour d'application de ce prix.",
+            "end_date": "Dernier jour d'application de ce prix. À laisser vide s'il est en vigueur : il s'arrête tout seul quand le tarif suivant commence."
+          }
+        },
+        "reconfigure": {
+          "title": "Modifier le tarif",
+          "description": "Ce que coûte un kWh du réseau sur une période.",
+          "data": {
+            "start_date": "Date de début",
+            "end_date": "Date de fin",
+            "pricing": "Type de tarif"
+          },
+          "data_description": {
+            "start_date": "Premier jour d'application de ce prix.",
+            "end_date": "Dernier jour d'application de ce prix. À laisser vide s'il est en vigueur : il s'arrête tout seul quand le tarif suivant commence."
+          }
+        },
+        "single": {
+          "title": "Tarif unique",
+          "data": {
+            "price": "Prix du kWh"
+          },
+          "data_description": {
+            "price": "Toutes taxes comprises, comme sur la facture, hors abonnement."
+          }
+        },
+        "peak_off_peak": {
+          "title": "Heures pleines / heures creuses",
+          "description": "Tout ce qui est hors des plages d'heures creuses est en heures pleines. Une plage peut passer minuit, par exemple de 22:30 à 06:30.",
+          "data": {
+            "peak_price": "Prix du kWh en heures pleines",
+            "off_peak_price": "Prix du kWh en heures creuses",
+            "off_peak_start_1": "Heures creuses, plage 1 : début",
+            "off_peak_end_1": "Heures creuses, plage 1 : fin",
+            "off_peak_start_2": "Heures creuses, plage 2 : début",
+            "off_peak_end_2": "Heures creuses, plage 2 : fin",
+            "off_peak_start_3": "Heures creuses, plage 3 : début",
+            "off_peak_end_3": "Heures creuses, plage 3 : fin"
+          },
+          "data_description": {
+            "peak_price": "Toutes taxes comprises, comme sur la facture, hors abonnement.",
+            "off_peak_price": "Toutes taxes comprises, comme sur la facture, hors abonnement."
+          }
+        }
+      },
+      "error": {
+        "end_before_start": "La date de fin est avant la date de début.",
+        "same_start": "Un autre tarif commence déjà à cette date.",
+        "overlap": "Ces dates chevauchent un autre tarif.",
+        "incomplete_slot": "Indiquez le début et la fin de la plage.",
+        "empty_slot": "La plage commence et finit à la même heure."
+      },
+      "abort": {
+        "reconfigure_successful": "Le tarif a été modifié."
+      }
+    }
+  },
+  "selector": {
+    "pricing": {
+      "options": {
+        "single": "Même prix toute la journée",
+        "peak_off_peak": "Heures pleines / heures creuses"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "self_consumption_savings": {
+        "name": "Économies d'autoconsommation"
+      },
+      "production_value": {
+        "name": "Valeur de la production solaire"
+      },
+      "self_consumed_energy": {
+        "name": "Énergie solaire autoconsommée"
+      },
+      "produced_energy": {
+        "name": "Énergie solaire produite"
+      }
+    }
+  }
+}

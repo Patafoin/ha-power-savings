@@ -1,0 +1,155 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Primera tarifa",
+        "description": "Lo que cuesta un kWh de la red durante un periodo. Empiece por la tarifa más antigua que quiera contar: la producción pasada también se valora. Después puede añadir las siguientes.",
+        "data": {
+          "start_date": "Fecha de inicio",
+          "end_date": "Fecha de fin",
+          "pricing": "Tipo de tarifa"
+        },
+        "data_description": {
+          "start_date": "Primer día en que se aplica este precio.",
+          "end_date": "Último día en que se aplica este precio. Déjelo vacío mientras esté vigente: termina solo cuando empieza la siguiente tarifa."
+        }
+      },
+      "single": {
+        "title": "Precio único",
+        "data": {
+          "price": "Precio del kWh"
+        },
+        "data_description": {
+          "price": "Con todos los impuestos incluidos, como en la factura, sin el término fijo."
+        }
+      },
+      "peak_off_peak": {
+        "title": "Horas punta y horas valle",
+        "description": "Todo lo que queda fuera de las franjas valle son horas punta. Una franja puede pasar de medianoche, por ejemplo de 22:30 a 06:30.",
+        "data": {
+          "peak_price": "Precio del kWh en horas punta",
+          "off_peak_price": "Precio del kWh en horas valle",
+          "off_peak_start_1": "Franja valle 1: inicio",
+          "off_peak_end_1": "Franja valle 1: fin",
+          "off_peak_start_2": "Franja valle 2: inicio",
+          "off_peak_end_2": "Franja valle 2: fin",
+          "off_peak_start_3": "Franja valle 3: inicio",
+          "off_peak_end_3": "Franja valle 3: fin"
+        },
+        "data_description": {
+          "peak_price": "Con todos los impuestos incluidos, como en la factura, sin el término fijo.",
+          "off_peak_price": "Con todos los impuestos incluidos, como en la factura, sin el término fijo."
+        }
+      }
+    },
+    "error": {
+      "end_before_start": "La fecha de fin es anterior a la de inicio.",
+      "same_start": "Otra tarifa ya empieza en esta fecha.",
+      "overlap": "Estas fechas se solapan con otra tarifa.",
+      "incomplete_slot": "Indique el inicio y el fin de la franja.",
+      "empty_slot": "La franja empieza y termina a la misma hora."
+    },
+    "abort": {
+      "no_solar": "El panel de Energía no tiene producción solar. Añada sus placas en Ajustes > Paneles de control > Energía y vuelva a intentarlo.",
+      "single_instance_allowed": "Ya está configurada. Añada una tarifa desde la página de la integración."
+    }
+  },
+  "config_subentries": {
+    "tariff": {
+      "entry_type": "Tarifa",
+      "initiate_flow": {
+        "user": "Añadir una tarifa",
+        "reconfigure": "Modificar la tarifa"
+      },
+      "step": {
+        "user": {
+          "title": "Añadir una tarifa",
+          "description": "Lo que cuesta un kWh de la red durante un periodo.",
+          "data": {
+            "start_date": "Fecha de inicio",
+            "end_date": "Fecha de fin",
+            "pricing": "Tipo de tarifa"
+          },
+          "data_description": {
+            "start_date": "Primer día en que se aplica este precio.",
+            "end_date": "Último día en que se aplica este precio. Déjelo vacío mientras esté vigente: termina solo cuando empieza la siguiente tarifa."
+          }
+        },
+        "reconfigure": {
+          "title": "Modificar la tarifa",
+          "description": "Lo que cuesta un kWh de la red durante un periodo.",
+          "data": {
+            "start_date": "Fecha de inicio",
+            "end_date": "Fecha de fin",
+            "pricing": "Tipo de tarifa"
+          },
+          "data_description": {
+            "start_date": "Primer día en que se aplica este precio.",
+            "end_date": "Último día en que se aplica este precio. Déjelo vacío mientras esté vigente: termina solo cuando empieza la siguiente tarifa."
+          }
+        },
+        "single": {
+          "title": "Precio único",
+          "data": {
+            "price": "Precio del kWh"
+          },
+          "data_description": {
+            "price": "Con todos los impuestos incluidos, como en la factura, sin el término fijo."
+          }
+        },
+        "peak_off_peak": {
+          "title": "Horas punta y horas valle",
+          "description": "Todo lo que queda fuera de las franjas valle son horas punta. Una franja puede pasar de medianoche, por ejemplo de 22:30 a 06:30.",
+          "data": {
+            "peak_price": "Precio del kWh en horas punta",
+            "off_peak_price": "Precio del kWh en horas valle",
+            "off_peak_start_1": "Franja valle 1: inicio",
+            "off_peak_end_1": "Franja valle 1: fin",
+            "off_peak_start_2": "Franja valle 2: inicio",
+            "off_peak_end_2": "Franja valle 2: fin",
+            "off_peak_start_3": "Franja valle 3: inicio",
+            "off_peak_end_3": "Franja valle 3: fin"
+          },
+          "data_description": {
+            "peak_price": "Con todos los impuestos incluidos, como en la factura, sin el término fijo.",
+            "off_peak_price": "Con todos los impuestos incluidos, como en la factura, sin el término fijo."
+          }
+        }
+      },
+      "error": {
+        "end_before_start": "La fecha de fin es anterior a la de inicio.",
+        "same_start": "Otra tarifa ya empieza en esta fecha.",
+        "overlap": "Estas fechas se solapan con otra tarifa.",
+        "incomplete_slot": "Indique el inicio y el fin de la franja.",
+        "empty_slot": "La franja empieza y termina a la misma hora."
+      },
+      "abort": {
+        "reconfigure_successful": "La tarifa se ha modificado."
+      }
+    }
+  },
+  "selector": {
+    "pricing": {
+      "options": {
+        "single": "El mismo precio todo el día",
+        "peak_off_peak": "Horas punta y horas valle"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "self_consumption_savings": {
+        "name": "Ahorro por autoconsumo"
+      },
+      "production_value": {
+        "name": "Valor de la producción solar"
+      },
+      "self_consumed_energy": {
+        "name": "Energía solar autoconsumida"
+      },
+      "produced_energy": {
+        "name": "Energía solar producida"
+      }
+    }
+  }
+}

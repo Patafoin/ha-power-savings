@@ -1,0 +1,155 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Erster Tarif",
+        "description": "Was eine kWh aus dem Netz in einem Zeitraum kostet. Beginnen Sie mit dem ältesten Tarif, der zählen soll: Auch die vergangene Erzeugung wird bewertet. Weitere Tarife können Sie danach hinzufügen.",
+        "data": {
+          "start_date": "Startdatum",
+          "end_date": "Enddatum",
+          "pricing": "Tarifart"
+        },
+        "data_description": {
+          "start_date": "Erster Tag, an dem dieser Preis gilt.",
+          "end_date": "Letzter Tag, an dem dieser Preis gilt. Leer lassen, solange er gültig ist: Er endet von selbst, wenn der nächste Tarif beginnt."
+        }
+      },
+      "single": {
+        "title": "Einheitspreis",
+        "data": {
+          "price": "Preis pro kWh"
+        },
+        "data_description": {
+          "price": "Inklusive aller Steuern, wie auf der Rechnung, ohne Grundgebühr."
+        }
+      },
+      "peak_off_peak": {
+        "title": "Haupt- und Nebenzeit",
+        "description": "Alles außerhalb der Nebenzeit-Zeitfenster ist Hauptzeit. Ein Zeitfenster darf über Mitternacht gehen, zum Beispiel von 22:30 bis 06:30.",
+        "data": {
+          "peak_price": "Preis pro kWh in der Hauptzeit",
+          "off_peak_price": "Preis pro kWh in der Nebenzeit",
+          "off_peak_start_1": "Nebenzeit, Zeitfenster 1: Beginn",
+          "off_peak_end_1": "Nebenzeit, Zeitfenster 1: Ende",
+          "off_peak_start_2": "Nebenzeit, Zeitfenster 2: Beginn",
+          "off_peak_end_2": "Nebenzeit, Zeitfenster 2: Ende",
+          "off_peak_start_3": "Nebenzeit, Zeitfenster 3: Beginn",
+          "off_peak_end_3": "Nebenzeit, Zeitfenster 3: Ende"
+        },
+        "data_description": {
+          "peak_price": "Inklusive aller Steuern, wie auf der Rechnung, ohne Grundgebühr.",
+          "off_peak_price": "Inklusive aller Steuern, wie auf der Rechnung, ohne Grundgebühr."
+        }
+      }
+    },
+    "error": {
+      "end_before_start": "Das Enddatum liegt vor dem Startdatum.",
+      "same_start": "Ein anderer Tarif beginnt bereits an diesem Datum.",
+      "overlap": "Dieser Zeitraum überschneidet sich mit einem anderen Tarif.",
+      "incomplete_slot": "Geben Sie Beginn und Ende des Zeitfensters an.",
+      "empty_slot": "Das Zeitfenster beginnt und endet zur selben Zeit."
+    },
+    "abort": {
+      "no_solar": "Das Energie-Dashboard hat keine Solarerzeugung. Fügen Sie Ihre Module unter Einstellungen > Dashboards > Energie hinzu und versuchen Sie es erneut.",
+      "single_instance_allowed": "Bereits eingerichtet. Fügen Sie einen Tarif auf der Seite der Integration hinzu."
+    }
+  },
+  "config_subentries": {
+    "tariff": {
+      "entry_type": "Tarif",
+      "initiate_flow": {
+        "user": "Tarif hinzufügen",
+        "reconfigure": "Tarif ändern"
+      },
+      "step": {
+        "user": {
+          "title": "Tarif hinzufügen",
+          "description": "Was eine kWh aus dem Netz in einem Zeitraum kostet.",
+          "data": {
+            "start_date": "Startdatum",
+            "end_date": "Enddatum",
+            "pricing": "Tarifart"
+          },
+          "data_description": {
+            "start_date": "Erster Tag, an dem dieser Preis gilt.",
+            "end_date": "Letzter Tag, an dem dieser Preis gilt. Leer lassen, solange er gültig ist: Er endet von selbst, wenn der nächste Tarif beginnt."
+          }
+        },
+        "reconfigure": {
+          "title": "Tarif ändern",
+          "description": "Was eine kWh aus dem Netz in einem Zeitraum kostet.",
+          "data": {
+            "start_date": "Startdatum",
+            "end_date": "Enddatum",
+            "pricing": "Tarifart"
+          },
+          "data_description": {
+            "start_date": "Erster Tag, an dem dieser Preis gilt.",
+            "end_date": "Letzter Tag, an dem dieser Preis gilt. Leer lassen, solange er gültig ist: Er endet von selbst, wenn der nächste Tarif beginnt."
+          }
+        },
+        "single": {
+          "title": "Einheitspreis",
+          "data": {
+            "price": "Preis pro kWh"
+          },
+          "data_description": {
+            "price": "Inklusive aller Steuern, wie auf der Rechnung, ohne Grundgebühr."
+          }
+        },
+        "peak_off_peak": {
+          "title": "Haupt- und Nebenzeit",
+          "description": "Alles außerhalb der Nebenzeit-Zeitfenster ist Hauptzeit. Ein Zeitfenster darf über Mitternacht gehen, zum Beispiel von 22:30 bis 06:30.",
+          "data": {
+            "peak_price": "Preis pro kWh in der Hauptzeit",
+            "off_peak_price": "Preis pro kWh in der Nebenzeit",
+            "off_peak_start_1": "Nebenzeit, Zeitfenster 1: Beginn",
+            "off_peak_end_1": "Nebenzeit, Zeitfenster 1: Ende",
+            "off_peak_start_2": "Nebenzeit, Zeitfenster 2: Beginn",
+            "off_peak_end_2": "Nebenzeit, Zeitfenster 2: Ende",
+            "off_peak_start_3": "Nebenzeit, Zeitfenster 3: Beginn",
+            "off_peak_end_3": "Nebenzeit, Zeitfenster 3: Ende"
+          },
+          "data_description": {
+            "peak_price": "Inklusive aller Steuern, wie auf der Rechnung, ohne Grundgebühr.",
+            "off_peak_price": "Inklusive aller Steuern, wie auf der Rechnung, ohne Grundgebühr."
+          }
+        }
+      },
+      "error": {
+        "end_before_start": "Das Enddatum liegt vor dem Startdatum.",
+        "same_start": "Ein anderer Tarif beginnt bereits an diesem Datum.",
+        "overlap": "Dieser Zeitraum überschneidet sich mit einem anderen Tarif.",
+        "incomplete_slot": "Geben Sie Beginn und Ende des Zeitfensters an.",
+        "empty_slot": "Das Zeitfenster beginnt und endet zur selben Zeit."
+      },
+      "abort": {
+        "reconfigure_successful": "Der Tarif wurde geändert."
+      }
+    }
+  },
+  "selector": {
+    "pricing": {
+      "options": {
+        "single": "Den ganzen Tag derselbe Preis",
+        "peak_off_peak": "Haupt- und Nebenzeit"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "self_consumption_savings": {
+        "name": "Ersparnis durch Eigenverbrauch"
+      },
+      "production_value": {
+        "name": "Wert der Solarerzeugung"
+      },
+      "self_consumed_energy": {
+        "name": "Selbst verbrauchte Solarenergie"
+      },
+      "produced_energy": {
+        "name": "Erzeugte Solarenergie"
+      }
+    }
+  }
+}

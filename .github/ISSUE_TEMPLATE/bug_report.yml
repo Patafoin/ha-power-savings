@@ -1,0 +1,31 @@
+name: Bug report
+description: Something does not work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, what you got. For a wrong amount, give your tariffs and the energy_kwh attribute of the sensor.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Power Savings version
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: ha_version
+    attributes:
+      label: Home Assistant version
+      placeholder: 2026.12.2
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Home Assistant logs mentioning power_savings (Settings → System → Logs).
+      render: text
