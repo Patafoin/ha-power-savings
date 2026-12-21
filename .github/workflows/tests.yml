@@ -32,5 +32,10 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - run: ${{ matrix.install }}
+      # The Bluetooth package the test fixtures patch, at the version Home Assistant pins:
+      # pip takes the latest one, which may not have what they patch.
+      - run: >-
+          pip install habluetooth
+          -c "$(python -c 'import homeassistant, pathlib; print(pathlib.Path(homeassistant.__file__).parent / "package_constraints.txt")')"
       - run: python -m pytest -q
 
